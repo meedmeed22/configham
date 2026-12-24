@@ -1,9 +1,8 @@
-# Last Update: 2026-12-24 09:42:15 UTC
-# Total Configs: 203
+# Last Update: 2026-12-24 16:57:25 UTC
+# Total Configs: 202
 # Filter: Port 443 only (Original addresses)
 #============================================================
 
-trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#%F0%9F%93%B672@oneclickvpnkeys
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@149.28.130.108:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=searchcreativejobsandshowcaseyourartistictalents.com#Tel-@AZARBAYJAB1🍶 10
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@167.88.61.20:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=api.browseseniorrolesandenhanceyourcareertoday.com#@cnetvpn 🇹🇷
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@169.197.140.214:443?security=tls&sni=courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com&type=tcp&headerType=none#🇩🇪All⁷ | @BigSmoke_Config
