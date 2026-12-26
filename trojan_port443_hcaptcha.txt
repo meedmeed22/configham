@@ -1,4 +1,4 @@
-# Last Update: 2026-12-26 08:10:30 UTC
+# Last Update: 2026-12-26 15:26:33 UTC
 # Total Configs: 176
 # Filter: Port 443 only (Address changed to www.hcaptcha.com)
 # Note: All addresses have been changed to www.hcaptcha.com
