@@ -1,14 +1,21 @@
-# Last Update: 2026-12-30 16:43:56 UTC
-# Total Configs: 150
+# Last Update: 2026-12-30 22:36:46 UTC
+# Total Configs: 151
 # Filter: Port 443 only (Address changed to www.hcaptcha.com)
 # Note: All addresses have been changed to www.hcaptcha.com
 #============================================================
 
-trojan://01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a@www.hcaptcha.com:443?path=/eyJqdW5rIjoiU1lRWEQyblRrSGUiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ==&security=tls&host=d1.charlie4871.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=d1.charlie4871.workers.dev#@V2rayNGVPN > کانفیگ رایگان
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@www.hcaptcha.com:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=api.browseseniorrolesandenhanceyourcareertoday.com#@cnetvpn 🇹🇷
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@www.hcaptcha.com:443?security=tls#[213422]
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@www.hcaptcha.com:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=api.connectingpeoplewithgreatjobs.com#@cnetvpn 🇺🇸
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@www.hcaptcha.com:443?security=tls&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&allowInsecure=0&sni=cdn.unlockyourfuturefindyourperfectcareer.com#@cnetvpn 🇫🇮
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@www.hcaptcha.com:443?host=gp3ws.wqky.2ap.ks.10081.cc.cd&path=/pg/li8571-f86256e9bb5299f2&sni=gp3ws.wqky.2ap.ks.10081.cc.cd&type=ws#☃️96@oneclickvpnkeys
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@www.hcaptcha.com:443?host=gp3ws.wqky.2ap.ks.10081.cc.cd&path=/pg/li8571-f86256e9bb5299f2&sni=gp3ws.wqky.2ap.ks.10081.cc.cd&type=ws#🇩🇪254530 | ⚡️Telegram = t.me/SOSkeyNET
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@www.hcaptcha.com:443?host=gp3ws.wqky.2ap.ks.10081.cc.cd&path=/pg/li8571-f86256e9bb5299f2&sni=gp3ws.wqky.2ap.ks.10081.cc.cd&type=ws#🇩🇪DE-🚀@VPNine1
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@www.hcaptcha.com:443?path=/pg/li8571-f86256e9bb5299f2&security=tls&insecure=0&host=gp3ws.wqky.2ap.ks.10081.cc.cd&type=ws&allowInsecure=0&sni=gp3ws.wqky.2ap.ks.10081.cc.cd#@vasl_bashim
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@www.hcaptcha.com:443?host=a6lcn.d1pu.3vx.yg.250602.cc.cd&path=/pg/li8571-f86256e9bb5299f2&sni=a6lcn.d1pu.3vx.yg.250602.cc.cd&type=ws#@V2ray_confiig
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@www.hcaptcha.com:443?host=a6lcn.d1pu.3vx.yg.250602.cc.cd&path=/pg/li8571-f86256e9bb5299f2&sni=a6lcn.d1pu.3vx.yg.250602.cc.cd&type=ws#[29557] - Telegram : @V2All
+trojan://0c075281-23c1-4e73-b52f-86e6991a537c@www.hcaptcha.com:443?host=a6lcn.d1pu.3vx.yg.250602.cc.cd&path=/pg/li8571-f86256e9bb5299f2&sni=a6lcn.d1pu.3vx.yg.250602.cc.cd&type=ws#☃️43@oneclickvpnkeys
+trojan://1c4a6290-0462-11f2-8e88-1239d0255272@www.hcaptcha.com:443?type=tcp&security=tls&headerType=none&fp=chrome&insecure=1&allowInsecure=1#🇸🇬254430 | ⚡️Telegram = t.me/SOSkeyNET
 trojan://20ba0c60-0133-11f1-95ef-1239d0255272@www.hcaptcha.com:443?path=/howdy&security=tls&insecure=1&host=uk1.test3.net&type=ws&allowInsecure=1&sni=uk1.test3.net#@KAFING_2
 trojan://2223970e6a0b8ad289d3c43dd85dd2c9@www.hcaptcha.com:443?mode=auto&security=tls&alpn=h2&extra={  "uplinkDataPlacement" : "auto"}&insecure=0&host=denyyyour-name.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=ssl.fastly.com#@V2rayLs | Telegram ✅️
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@www.hcaptcha.com:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#@monix_shop8 🇰🇷
@@ -31,8 +38,10 @@ trojan://MITIVpN@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tar
 trojan://Masir_Sefid@www.hcaptcha.com:443?security=reality&headerType=none&fp=chrome&type=tcp&sni=store.steampowered.com#@VpnCostumer+|+بیا+تو+وصل+باش+💙
 trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇳🇬
 trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🌙
+trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🇬🇧254567 | ⚡️Telegram = t.me/SOSkeyNET
 trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇳🇬
 trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🌙
+trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@VPNine1---@VPNine1/---@VPNine1---@VPNine1/---@VPNine1---@VPNine1/D-e2@VPNine1---@VPNine1/---@VPNine1---@VPNine1/---@VPNine1---@VPNine1&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#🇬🇧GB-🚀@VPNine1
 trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-33e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇳🇬
 trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-33e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🌙
 trojan://MiTIVPN@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/D-e2@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh/---@Tarkshodeh---@Tarkshodeh&security=tls&alpn=http/1.1&insecure=0&host=mitivpn---ss--s---mitivpn-11e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@Tarkshodeh 🇳🇬
@@ -49,14 +58,13 @@ trojan://MiTiVPN@www.hcaptcha.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84e
 trojan://MiTiVPN@www.hcaptcha.com:443?type=ws&host=Abu.ac.ir&path=/---@MiTiVPN---@MiTiVPN&security=tls&fp=chrome&sni=cdn.akamai.steamstatic.com&alpn=http/1.1&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#⚡️  @Nap_v2ray 🇮🇶
 trojan://MiTiVPN@www.hcaptcha.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http/1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#🔰 @prrofile_purple (تلگرام)
 trojan://PZ21Lf0lOv43ISp3wWtpOg@www.hcaptcha.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=0yh5fx0h24pv.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
-trojan://R3jyS309IFXY1Ta0NKZO_EC5@www.hcaptcha.com:443?path=/live/dc853641-4531-46d4-93d2-fc5eabfabfa9?ed=2560&security=tls&alpn=http/1.1&insecure=1&host=spider-mohsen-production.up.railway.app&fp=chrome&type=ws&allowInsecure=1&sni=spider-mohsen-production.up.railway.app#@proxy_online_net
+trojan://SvCfTrojanbcdd0a945ddc@www.hcaptcha.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@NexGozar | 15
 trojan://SvCfTrojanbcdd0a945ddc@www.hcaptcha.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@NexGozar | 9
 trojan://SvCfTrojanbcdd0a945ddc@www.hcaptcha.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@pass_net 3
 trojan://SvCfTrojanbcdd0a945ddc@www.hcaptcha.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@pass_net 4
-trojan://SvCfTrojanbcdd0a945ddc@www.hcaptcha.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@v2ray313 کانالمون 🍗
 trojan://Telegram-Config0plus@www.hcaptcha.com:443?path=/ca-cl&security=tls&insecure=0&host=go.appsflyer.com.r3xxe.eu.cc&type=ws&allowInsecure=0&sni=go.appsflyer.com.r3xxe.eu.cc#TEL;Father_vpn
-trojan://UX82473651@www.hcaptcha.com:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#@NexGozar | 13
 trojan://UX82473651@www.hcaptcha.com:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#@pass_net 4
+trojan://UX82473651@www.hcaptcha.com:443?security=tls&fp=chrome&sni=faithful-lemming.otter826.click#@OutlineReleasedKey
 trojan://UX82473651@www.hcaptcha.com:443?sni=faithful-lemming.otter826.click#@pass_net 4
 trojan://UX82473651@www.hcaptcha.com:443?sni=faithful-lemming.otter826.click#@pass_net 5
 trojan://UX82473651@www.hcaptcha.com:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@pass_net 3
@@ -64,12 +72,11 @@ trojan://UX82473651@www.hcaptcha.com:443?sni=faithful-lemming.otter826.click&pee
 trojan://UX82473651@www.hcaptcha.com:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#@pass_net 5
 trojan://UX82473651@www.hcaptcha.com:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net 2
 trojan://UX82473651@www.hcaptcha.com:443?sni=faithful-lemming.otter826.click&type=tcp#@pass_net 5
-trojan://UX82473651@www.hcaptcha.com:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#@NexGozar | 13
-trojan://UX82473651@www.hcaptcha.com:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#@NexGozar | 9
 trojan://UX82473651@www.hcaptcha.com:443?security=tls#@pass_net 2
 trojan://UX82473651@www.hcaptcha.com:443?security=tls#@pass_net 4
 trojan://UX82473651@www.hcaptcha.com:443?security=tls#@pass_net 5
 trojan://WFer-5gN21nfHbVB2N8s71Z74EPUfzVj@www.hcaptcha.com:443?security=tls&alpn=h2,http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fi.zhabulik.ru#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@www.hcaptcha.com:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#@fastkanfig
 trojan://auto@www.hcaptcha.com:443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#🩵+@Azarakhsh_Proxy+🩷
 trojan://auto@www.hcaptcha.com:443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#🩵+@Azarakhsh_Proxy+🩷
 trojan://bX_lNHWoW6ywq82mI=KUr+8i__VSp0Hs_E@www.hcaptcha.com:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0#TEL;Father_vpn
@@ -77,12 +84,9 @@ trojan://bpb-trojan@www.hcaptcha.com:443?path=/tr?ed&security=tls&host=fcspring.
 trojan://bptHV5U91mWneB61rRKhCQ8f@www.hcaptcha.com:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=87.121.218.169#@leviconfigs🪐-26
 trojan://bptHV5U91mWneB61rRKhCQ8f@www.hcaptcha.com:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0#@leviconfigs🪐-14
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@www.hcaptcha.com:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#@pass_net 4
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@www.hcaptcha.com:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#[19580] - Telegram : @configraygan
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@www.hcaptcha.com:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6# ⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@www.hcaptcha.com:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#@appsooner کانال تلگرام 🕊️
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@www.hcaptcha.com:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#[19588] - Telegram : @configraygan
 trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@www.hcaptcha.com:443?sni=static.anmbl.com&security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&headerType=none&type=tcp&host=&fp=chrome#@pass_net 5
-trojan://db266163-bcd8-4d17-bd11-89dc2d47fe71@www.hcaptcha.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🇩🇪@IRAN_V2PING
 trojan://de4dbc41-fe13-4498-b5b4-083e451270f6@www.hcaptcha.com:443?path=/my-wbv&security=tls&insecure=0&host=zaintest.vuclip.com.cyylr.eu.cc&type=ws&allowInsecure=0&sni=zaintest.vuclip.com.cyylr.eu.cc#TEL:Father_vpn
 trojan://e0e09a65-9868-43de-9265-0af95e8b4dd8@www.hcaptcha.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🇩🇪@IRAN_V2PING
 trojan://ffa7b2ef-fffe-4643-b67c-f9fb9fa65766@www.hcaptcha.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#🇩🇪@IRAN_V2PING
@@ -90,7 +94,6 @@ trojan://humanity@www.hcaptcha.com:443?path=/assignment&security=tls&alpn=http/1
 trojan://humanity@www.hcaptcha.com:443?path=/assignment&security=tls&alpn=http/1.1&fm={#@VPsave
 trojan://humanity@www.hcaptcha.com:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0#Telegram:@v2rayng3
 trojan://humanity@www.hcaptcha.com:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&ech=ip.gs+udp://8.8.8.8&type=ws&allowInsecure=0&sni=www.calmlunch.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
-trojan://humanity@www.hcaptcha.com:443?security=tls&sni=www.calmlunch.com&type=ws&host=www.calmlunch.com&path=/assignment#v2ray_configs_pool-183
 trojan://humanity@www.hcaptcha.com:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#@Tarkshodeh 🇺🇲
 trojan://humanity@www.hcaptcha.com:443?path=//assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
 trojan://humanity@www.hcaptcha.com:443?path=//assignment&security=tls&alpn=http/1.1&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104"]}}]}&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#@prrofile_purple | 𝗙𝗮𝗦𝗧 💚
@@ -137,9 +140,7 @@ trojan://mitivpn@www.hcaptcha.com:443?path=/---@Tarkshodeh---@Tarkshodeh/---@Tar
 trojan://mitivpn@www.hcaptcha.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP&security=tls&alpn=http/1.1&insecure=0&host=mitivpn-mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#@𝗠𝗲𝘁𝗶𝗩𝗜𝗣⚡🇩🇪⚡•1•
 trojan://mitivpn@www.hcaptcha.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSus---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN&security=tls&alpn=http/1.1&insecure=0&host=mitivpn-mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com#@cnetvpn
 trojan://mitivpn@www.hcaptcha.com:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=/mitivpn?&security=tls&alpn=http/1.1&insecure=0&host=shah.miti.lifeStyle.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#@VPsave
-trojan://mitivpn@www.hcaptcha.com:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=/mitivpn?&security=tls&alpn=http/1.1&insecure=0&host=shah.miti.lifeStyle.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#@bored_vpn
 trojan://mitivpn@www.hcaptcha.com:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=/mitivpn?&security=tls&alpn=http/1.1&insecure=0&host=shah.miti.lifeStyle.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#@VPsave
-trojan://mitivpn@www.hcaptcha.com:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=/mitivpn?&security=tls&alpn=http/1.1&insecure=0&host=shah.miti.lifeStyle.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#@bored_vpn
 trojan://mitivpn@www.hcaptcha.com:443?path=/index.html/ed=mitivpn&security=tls&alpn=http/1.1&insecure=0&host=gamingdll.ir&fp=chrome&type=ws&allowInsecure=0&sni=gamingdll.ir#TEL;Father_vpn
 trojan://mitivpn@www.hcaptcha.com:443?type=ws&security=tls&path=/mitivpn?&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http/1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#configraygan
 trojan://mitivpn@www.hcaptcha.com:443?type=ws&security=tls&path=/mitivpn?&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http/1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#configraygan
