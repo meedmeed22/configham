@@ -1,10 +1,11 @@
-# Last Update: 2027-01-01 23:14:34 UTC
-# Total Configs: 628
-# Valid Configs: 628
+# Last Update: 2027-01-02 04:49:32 UTC
+# Total Configs: 629
+# Valid Configs: 629
 # Invalid Configs: 399
-# Total Processed: 4043
+# Total Processed: 4045
 #============================================================
 
+vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&host=%2F%3FTelegram---bored_vpn---bored_vpn---bored_vpn---bored_vpn&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#%40bored_vpn
 vless://00feda63-87ca-445f-8bcf-504e1bc35629@46.8.69.202:443?security=reality&encryption=none&pbk=OJr3EQNsB0hf6cU3ePC8viVMDEv9JQx_7edt_qt28ws&headerType=none&fp=chrome&spx=/&type=tcp&sni=www.cloudflare.com&sid=8aef71c0#@VPsave
 vless://00feda63-87ca-445f-8bcf-504e1bc35629@46.8.69.202:443?security=reality&encryption=none&pbk=OJr3EQNsB0hf6cU3ePC8viVMDEv9JQx_7edt_qt28ws&headerType=none&fp=chrome&spx=/&type=tcp&sni=www.cloudflare.com&sid=8aef71c0#canfingV2rayNG-197
 vless://0139a115-6885-4a78-85f4-cca41306b416@31.56.214.236:443?security=reality&encryption=none&pbk=TDYUzMjtAUkbHkTYQr2hBZ9CBrf2hRhRmkC1mDNlWQg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.autoparts244.net&sid=e6ca1c6d68a99ce6#@VPsave
